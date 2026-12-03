@@ -141,9 +141,16 @@ A task is complete when the functionality has been implemented, tested, and veri
 The team will review progress, identify challenges, and apply lessons learned throughout development. This charter may be updated as project requirements and working practices evolve.
 
 ## 🪞 Reflection on Agile Charter:
-Creating the Agile Team Charter helped me understand the importance of defining project goals, responsibilities, and working agreements. It established a common understanding of how the WashTrack team should collaborate, manage tasks, and maintain software quality. I also learned that an Agile charter is a living document that can be updated as the project evolves and new challenges arise.
 
----
+Situation: At the beginning of the WashTrack project, the team needed a clear understanding of the project’s objectives and how members would work together.
+
+Task: I had to develop an Agile Team Charter that defined the project goals, team responsibilities, values, and working agreements.
+
+Action: I outlined the team’s objectives, assigned key responsibilities, established communication and collaboration guidelines, and defined expectations for completing tasks.
+
+Result: Creating the charter helped me understand the importance of teamwork, accountability, and clear communication in Agile development. I also learned that an Agile Team Charter is a living document that can be updated as the project develops and new challenges arise.
+
+--
 ## 👤 User Stories & Tasks
 
 ### User 1: 📱 Student Registration and Login
@@ -215,9 +222,15 @@ Verify the deployed application.
 
 ## 🪞 Reflection on User Stories & Tasks:
 
-Creating user stories and breaking them into smaller tasks helped me understand how Agile translates user needs into manageable development activities. Writing stories from the users' perspectives ensured that WashTrack's features addressed practical problems. Breaking each story into tasks also made development easier to organise, track, and test using Trello.
+Situation: During the development of WashTrack, we needed to identify the different features required to address students’ laundry-related challenges.
 
----
+Task: I had to create user stories from the users’ perspectives and break them down into smaller, manageable development tasks.
+
+Action: I identified the users’ needs, wrote user stories describing the expected functionality, and divided each story into tasks that could be organised, tracked, and tested using Trello.
+
+Result: This helped me understand how Agile translates user requirements into practical development activities. It also made it easier to organise the workload, monitor progress, and ensure that the application addressed users’ actual needs.
+
+--
 ## 🖼️ Product Backlog: Trello
 
 <table>
@@ -229,8 +242,13 @@ Creating user stories and breaking them into smaller tasks helped me understand 
 
 ## 🪞 Reflection on Product Backlog:
 
-Creating the product backlog was challenging because I had to identify and organise the different features and requirements of WashTrack. There was a lot to consider, and prioritising the tasks required careful planning. However, I managed to work through the process and develop a structured list of requirements. This helped me understand the importance of prioritisation and planning in Agile development.
+Situation: Developing the WashTrack product backlog required identifying all the features and requirements needed for the application.
 
+Task: I had to organise and prioritise these requirements according to their importance to the project.
+
+Action: I identified the main features, considered user needs, and arranged the requirements into prioritised backlog items.
+
+Result: Although the process was challenging and involved a lot of work, I managed to complete the product backlog. I learned how proper prioritisation helps guide development and keeps the project focused on its objectives.
 
 ---
 ## 🏃🏾 Sprint Backlog: Trello
@@ -244,9 +262,14 @@ Creating the product backlog was challenging because I had to identify and organ
 
 ## 🪞 Reflection on Sprint Backlog:
 
-Developing the sprint backlog was challenging because I had to break larger features into smaller, manageable tasks and organise them according to development priorities. The process involved considerable planning, but I managed to complete it by focusing on the project's main objectives. I learned how sprint backlogs help organise workloads, monitor progress, and keep development focused on achievable goals.
+Situation: After creating the product backlog, I needed to divide the project requirements into manageable development activities.
 
----
+Task: My responsibility was to select tasks for each sprint and organise them according to development priorities.
+
+Action: I broke larger features into smaller tasks, grouped related activities, and planned what needed to be completed during each sprint.
+
+Result: The process was challenging and required considerable planning, but I managed to work through it and complete the sprint backlog. I learned how sprint planning helps manage workloads and monitor development progress.
+
 ## 🏃🏾 Agile Logbook: Trello
 
 <table>
@@ -258,4 +281,10 @@ Developing the sprint backlog was challenging because I had to break larger feat
 
 ## 🪞 Reflection on Agile Logbook:
 
-Maintaining the Agile logbook was challenging because it required me to document development activities, challenges, progress, and lessons learned. Recording and organising the information took time, especially when reflecting on the different stages of WashTrack. Despite the workload, I struggled to complete the logbook to enterprise standard but completed it nonetheless. This experience taught me the importance of documenting progress and reflecting on challenges to identify areas for improvement in future projects.
+Situation: Throughout the development of WashTrack, I needed to maintain an Agile logbook to record the team’s activities, progress, challenges, and lessons learned.
+
+Task: I had to document the different stages of development and reflect on the work completed.
+
+Action: I recorded the development activities, challenges encountered, solutions applied, and progress made throughout the project.
+
+Result: Maintaining the logbook was challenging and involved a lot of work, but I managed to complete it. I learned the importance of documenting project activities and reflecting on experiences to improve future development work.
